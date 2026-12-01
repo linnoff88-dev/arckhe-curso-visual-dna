@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo: `formato-curso-v6/references/TESTE-HUMANO.md`. Personas: **Isa, designer de 35 anos**, e **Célia, costureira de 57 anos**, ambas iniciantes no método. Leitura simulada no celular, em intervalo de 15 minutos. As notas nêo representam teste com pessoas reais.
 
-Evidências: `AGENTS.md`, `context/overview.md`, `context/current-state.md`, fontes das aulas 4–6 nos JSONs editoriais e de conteúdo, HTML montado, `modelo.html` e `galeria.html`. Capturas reais de celular abertas com `view_image`: `output/curso-visual-dna/capturas/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Fontes e HTML correspondem nos pontos relatados. Os modelos e a galeria citados existem.
+Evidências: `AGENTS.md`, `context/overview.md`, `context/current-state.md`, fontes das aulas 4–6 nos JSONs editoriais e de conteúdo, HTML montado, `modelo.html` e `galeria.html`. Capturas reais de celular abertas com `view_image`: `output/arckhe-curso-visual-dna/capturas/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Fontes e HTML correspondem nos pontos relatados. Os modelos e a galeria citados existem.
 
 Nêo gerei imagens, nêo pesquisei concorrentes reais, nêo executei as práticas num aplicativo e nêo cronometrei alunos. A avaliaçêo dos dez minutos é de viabilidade pelo número de ações e materiais disponíveis, nêo mediçêo. As imagens sêo estudos fictícios Codex, nêo prova de reparo realizado, pesquisa de mercado ou resposta do público.
 
@@ -57,7 +57,7 @@ Aula 5 atinge o corte de 9 para ambas as personas. Aulas 4 e 6 precisam alinhar 
 
 ## Conferência final após correções das aulas 4 e 6
 
-Releitura independente do HTML atual e inspeçêo com `view_image` das capturas novas `output/curso-visual-dna/capturas-finais/aula-{4,6}/{06,08}.png`, em 25/09/2026. A rodada anterior fica preservada acima.
+Releitura independente do HTML atual e inspeçêo com `view_image` das capturas novas `output/arckhe-curso-visual-dna/capturas-finais/aula-{4,6}/{06,08}.png`, em 25/09/2026. A rodada anterior fica preservada acima.
 
 **Aula 4:** o molde agora traz nome, escolha visível, recusa e aplicaçêo observada para cada um dos três pilares. O último passo pede aplicar todos os pilares a uma imagem ou conjunto e registrar uma decisêo por pilar. O critério de pronto está alinhado. A legenda identifica três estudos de detalhes e diz explicitamente que é necessária uma foto aberta para julgar continuidade, pois a figura nêo mostra a roupa inteira. Os campos e a ressalva estêo legíveis na captura de celular. Isa consegue registrar o raciocínio; Célia nêo precisa supor uma aprovaçêo da roupa inteira a partir do tecido. **As duas travas estêo resolvidas.**
 

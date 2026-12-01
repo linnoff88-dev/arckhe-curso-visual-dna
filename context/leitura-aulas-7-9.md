@@ -2,7 +2,7 @@
 
 25/09/2026. Protocolo TESTE-HUMANO da skill formato-curso-v6. Personas: Isa, designer de 35 anos, e Célia, costureira de 57 anos; ambas iniciantes no método. Simulaçêo de leitura no celular, em intervalo, com prática de dez minutos. Nêo houve teste com pessoas reais, geraçêo de imagens ou produçêo em aplicativo externo.
 
-Evidências: AGENTS.md, context/overview.md e current-state.md; aulas/aula-7.html a aula-9.html e seções v-aula-N em curso.html; modelo.html, galeria.html e context/contraste.json. Originais assets/img/aula-7.webp a aula-9.webp inspecionados por view_image, assim como capturas 02, 04, 06 e 08 das três aulas e 05 das aulas 7 e 8 em output/curso-visual-dna/capturas. O cálculo de contraste foi repetido localmente com luminância relativa sRGB, sem afirmar execuçêo no verificador externo.
+Evidências: AGENTS.md, context/overview.md e current-state.md; aulas/aula-7.html a aula-9.html e seções v-aula-N em curso.html; modelo.html, galeria.html e context/contraste.json. Originais assets/img/aula-7.webp a aula-9.webp inspecionados por view_image, assim como capturas 02, 04, 06 e 08 das três aulas e 05 das aulas 7 e 8 em output/arckhe-curso-visual-dna/capturas. O cálculo de contraste foi repetido localmente com luminância relativa sRGB, sem afirmar execuçêo no verificador externo.
 
 ## Aula 7 — Dê uma funçêo a cada elemento visual
 
@@ -54,7 +54,7 @@ Aula 7: 9,4, aprovada. Aulas 8 e 9: 8,9 cada, com ajustes curtos indicados. O ma
 
 ## Rodada 2 — conferência das correções
 
-Releitura de aulas/aula-8.html e aula-9.html, das duas seções em curso.html e inspeçêo por view_image das capturas finais `aula-8/05.png`, `08.png`, `09.png` e `aula-9/04.png` em output/curso-visual-dna/capturas-finais.
+Releitura de aulas/aula-8.html e aula-9.html, das duas seções em curso.html e inspeçêo por view_image das capturas finais `aula-8/05.png`, `08.png`, `09.png` e `aula-9/04.png` em output/arckhe-curso-visual-dna/capturas-finais.
 
 **Aula 8: 9,5/10, aprovada.** Corpo, critério de pronto, molde e checklist agora permitem escolher o exemplo pronto ou uma peça própria, identificando qual foi avaliado. A orientaçêo manda aplicar a dupla indicada na peça ou medir as cores realmente utilizadas. O molde registra texto, fundo, relaçêo medida e revisêo dos três níveis. Na simulaçêo de Célia, é possível fazer a análise do exemplo real dentro dos dez minutos, sem aprender um editor e sem declarar que produziu uma peça. Isa pode fazer a mesma conferência na peça própria, com as cores reais. As capturas finais mostram a correçêo legível e consistente. O problema identificado na primeira rodada foi resolvido; nenhuma nova trava impeditiva encontrada.
 

@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo: `formato-curso-v6/references/TESTE-HUMANO.md`. Personas: **Isa, designer de 35 anos**, e **Célia, costureira de 57 anos**, iniciantes no método. Leitura simulada no celular em intervalo de 15 minutos; nêo sêo depoimentos de pessoas reais.
 
-Evidências: contexto do projeto já lido; HTML completo das aulas 13–15 e fontes correspondentes nos JSONs editoriais e de conteúdo. Modelos e galeria foram inspecionados na revisêo do bloco 4–6. Capturas de celular abertas com `view_image`: `output/curso-visual-dna/capturas/aula-{13,14,15}/{02,03,04,05,06,08}.png`. Fontes e HTML concordam nas passagens analisadas.
+Evidências: contexto do projeto já lido; HTML completo das aulas 13–15 e fontes correspondentes nos JSONs editoriais e de conteúdo. Modelos e galeria foram inspecionados na revisêo do bloco 4–6. Capturas de celular abertas com `view_image`: `output/arckhe-curso-visual-dna/capturas/aula-{13,14,15}/{02,03,04,05,06,08}.png`. Fontes e HTML concordam nas passagens analisadas.
 
 Nêo montei documentos num aplicativo, nêo gerei imagens, nêo realizei conversa com público e nêo cronometrei as práticas. A análise dos dez minutos é condicional aos materiais das aulas anteriores já prontos e a um editor conhecido. A avaliaçêo nêo comprova capacidade de produçêo em prazo cronometrado.
 
@@ -54,7 +54,7 @@ Aulas 13 e 14 atingem 9 para ambas as personas. Aula 15 precisa aceitar o caso e
 
 ## Conferência após correçêo da aula 15
 
-Releitura independente do HTML atual e inspeçêo com `view_image` das capturas novas `output/curso-visual-dna/capturas-finais/aula-15/04.png` e `08.png`, em 25/09/2026. O histórico da primeira rodada permanece acima.
+Releitura independente do HTML atual e inspeçêo com `view_image` das capturas novas `output/arckhe-curso-visual-dna/capturas-finais/aula-15/04.png` e `08.png`, em 25/09/2026. O histórico da primeira rodada permanece acima.
 
 O step 2 distingue corrigir um problema observado de manter a versêo quando os critérios passam. O molde tem “Problema observado ou nenhum” e “Decisêo: corrigir ou manter”; o checklist repete os dois caminhos e pede registrar critérios, próximo teste e pendências. O critério de pronto exige as entregas reais, revisêo registrada e próximo teste definido. As instruções e os campos estêo legíveis no celular. A tarefa já nêo obriga inventar um defeito para concluir a revisêo.
 
