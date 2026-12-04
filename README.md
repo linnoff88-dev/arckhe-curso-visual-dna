@@ -29,7 +29,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/cursos/296-visual-dna-direcao-de-arte-e-branding-com-ia-v6-2/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/)
 <!-- /arckhe-backlink:v1 -->

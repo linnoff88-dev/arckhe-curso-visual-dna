@@ -1,36 +1,36 @@
-<!DOCTYPE html>
-<html data-theme="papel" lang="pt-BR"><head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><link href="assets/aula.css" rel="stylesheet"/><title>Ficha de DNA visual · ARCKHÉ</title><link data-nome="Português" href="modelo.html" hreflang="pt-BR" rel="alternate"/><link data-nome="English" href="en/modelo.html" hreflang="en" rel="alternate"/><link data-nome="Español" href="es/modelo.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-</head><body><main class="wrap"><p><a href="curso.html#trilha">Voltar à trilha</a></p><h1>Ficha de DNA visual</h1><p>Copie os campos para seu editor de notas. Preencha ao longo das aulas; preserve o que ainda estiver pendente.</p><p><a download="" href="assets/modelo-dna.txt">Baixar ficha em texto</a></p><pre style="white-space:pre-wrap;font:inherit;background:var(--panel);padding:20px;border:1px solid var(--line)"># Minha legenda de DNA visual
-Versêo e data:
+<!DOCTYPE html> <html data-theme="papel" lang="pt-BR"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta content="width=device-width,initial-scale=1" name="viewport"><link href="assets/aula.css" rel="stylesheet"><title>Ficha de DNA visual · ARCKHÉ</title><link data-nome="Português" href="modelo.html" hreflang="pt-BR" rel="alternate"><link data-nome="English" href="en/modelo.html" hreflang="en" rel="alternate"><link data-nome="Español" href="es/modelo.html" hreflang="es" rel="alternate"> <meta name="viewport" content="width=device-width,initial-scale=1"> <style>@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}</style> </head><body><div class="rc-panel" role="region" aria-label="Ajustes de leitura" translate="no"><div class="rc-group" role="group" aria-label="Tema"><button type="button" class="rc-btn" data-arckhe-set-theme="papel">Papel</button><button type="button" class="rc-btn" data-arckhe-set-theme="sepia">Sepia</button><button type="button" class="rc-btn" data-arckhe-set-theme="escuro">Escuro</button></div> <div class="rc-group" role="group" aria-label="Fonte"><button type="button" class="rc-btn" data-arckhe-set-font="serif">Serif</button><button type="button" class="rc-btn" data-arckhe-set-font="sans">Sans</button><button type="button" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade máxima">Aa↹</button></div> <div class="rc-group" role="group" aria-label="Tamanho do texto"><button type="button" class="rc-btn" data-arckhe-set-fontscale="100">A</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="112">A+</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="125">A++</button></div> <div class="rc-group" role="group" aria-label="Largura da linha"><button type="button" class="rc-btn" data-arckhe-set-linewidth="62">Estreito</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="66">Medio</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="70">Largo</button></div></div><main class="wrap"><p><a href="curso.html#trilha">Voltar à trilha</a></p><h1>Ficha de DNA visual</h1><p>Copie os campos para seu editor de notas. Preencha ao longo das aulas; preserve o que ainda estiver pendente.</p><p><a download="" href="assets/modelo-dna.txt">Baixar ficha em texto</a></p><pre style="white-space:pre-wrap;font:inherit;background:var(--panel);padding:20px;border:1px solid var(--line)"># Minha legenda de DNA visual
+Versão e data:
 Responsável:
 
 ## Núcleo em cinco linhas
@@ -40,10 +40,10 @@ Oferta:
 Diferença observável:
 Evidência disponível ou pendente:
 
-## Mensagem e açêo
+## Mensagem e ação
 Mensagem:
-Sensaçêo desejada (hipótese):
-Açêo para o público:
+Sensação desejada (hipótese):
+Ação para o público:
 
 ## Três pilares
 1. Pilar / escolha visível / recusa:
@@ -53,10 +53,10 @@ Açêo para o público:
 ## Painel com seis referências
 Assunto 1 e 2 / origem / aproveitar / evitar:
 Luz 1 e 2 / origem / aproveitar / evitar:
-Composiçêo 1 e 2 / origem / aproveitar / evitar:
+Composição 1 e 2 / origem / aproveitar / evitar:
 
 ## Mapa de significado (seis a dez elementos)
-Elemento / funçêo / associaçêo desejada / teste
+Elemento / função / associação desejada / teste
 Fundo:
 Texto:
 Destaque:
@@ -69,25 +69,66 @@ Três características fixas:
 Uma variável permitida:
 Imagem 1 (arquivo real):
 Imagem 2 (arquivo real):
-Comparaçêo e decisêo:
-Origem e autorizaçêo:
+Comparação e decisão:
+Origem e autorização:
 
 ## Aplicações
-Apresentaçêo / arquivo / revisêo:
-Convite / arquivo / revisêo:
-Detalhe / arquivo / revisêo:
+Apresentação / arquivo / revisão:
+Convite / arquivo / revisão:
+Detalhe / arquivo / revisão:
 
-## Percepçêo
+## Percepção
 Perguntas neutras:
 Coleta: realizada ou pendente
 Fala registrada:
-Interpretaçêo (hipótese):
+Interpretação (hipótese):
 Próximo teste:
 
-## Revisêo
-Mensagem / leitura / evidência / coerência / repetiçêo:
+## Revisão
+Mensagem / leitura / evidência / coerência / repetição:
 Exemplo aprovado e motivo:
 Exemplo rejeitado e motivo:
-Mudança desta versêo:
+Mudança desta versão:
 Pendências reais:
-</pre><h2>Mapa preenchido: Fio Claro</h2><figure class="largo"><div class="janela"><div class="tela-top"><span>Mapa preenchido · hipóteses do caso fictício</span></div><div class="janela-body"><div class="item doc"><p><b>Fundo cru</b><br/>Funçêo: Separar o assunto<br/>Associaçêo desejada: Material natural<br/>Teste: Assunto continua evidente?</p></div><div class="item doc"><p><b>Texto azul profundo</b><br/>Funçêo: Permitir leitura<br/>Associaçêo desejada: Organizaçêo<br/>Teste: Texto pequeno é legível?</p></div><div class="item doc"><p><b>Detalhe ferrugem</b><br/>Funçêo: Marcar um ponto<br/>Associaçêo desejada: Trabalho manual<br/>Teste: Destaque compete com a foto?</p></div><div class="item doc"><p><b>Forma retangular</b><br/>Funçêo: Repetir o remendo<br/>Associaçêo desejada: Continuidade<br/>Teste: Forma ajuda a explicar o reparo?</p></div><div class="item doc"><p><b>Textura visível</b><br/>Funçêo: Mostrar acabamento<br/>Associaçêo desejada: Cuidado<br/>Teste: Pontos permanecem reconhecíveis?</p></div><div class="item doc"><p><b>Foto com contexto</b><br/>Funçêo: Explicar o serviço<br/>Associaçêo desejada: Transparência<br/>Teste: É possível reconhecer a roupa?</p></div></div></div><figcaption>Seis elementos com papéis diferentes. As associações precisam de teste.</figcaption></figure></main><nav aria-label="Idioma" class="langs" style="display:flex;gap:10px;flex-wrap:wrap;font-size:14px;padding:8px 0"><a aria-current="page" href="modelo.html">Português</a><a href="en/modelo.html">English</a><a href="es/modelo.html">Español</a></nav></body></html>
+</pre><h2>Mapa preenchido: Fio Claro</h2><figure class="largo"><div class="janela"><div class="tela-top"><span>Mapa preenchido · hipóteses do caso fictício</span></div><div class="janela-body"><div class="item doc"><p><b>Fundo cru</b><br>Função: Separar o assunto<br>Associação desejada: Material natural<br>Teste: Assunto continua evidente?</p></div><div class="item doc"><p><b>Texto azul profundo</b><br>Função: Permitir leitura<br>Associação desejada: Organização<br>Teste: Texto pequeno é legível?</p></div><div class="item doc"><p><b>Detalhe ferrugem</b><br>Função: Marcar um ponto<br>Associação desejada: Trabalho manual<br>Teste: Destaque compete com a foto?</p></div><div class="item doc"><p><b>Forma retangular</b><br>Função: Repetir o remendo<br>Associação desejada: Continuidade<br>Teste: Forma ajuda a explicar o reparo?</p></div><div class="item doc"><p><b>Textura visível</b><br>Função: Mostrar acabamento<br>Associação desejada: Cuidado<br>Teste: Pontos permanecem reconhecíveis?</p></div><div class="item doc"><p><b>Foto com contexto</b><br>Função: Explicar o serviço<br>Associação desejada: Transparência<br>Teste: É possível reconhecer a roupa?</p></div></div></div><figcaption>Seis elementos com papéis diferentes. As associações precisam de teste.</figcaption></figure></main><nav aria-label="Idioma" class="langs" style="display:flex;gap:10px;flex-wrap:wrap;font-size:14px;padding:8px 0"><a aria-current="page" href="modelo.html">Português</a><a href="en/modelo.html">English</a><a href="es/modelo.html">Español</a></nav><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>
