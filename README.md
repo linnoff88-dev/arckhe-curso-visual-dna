@@ -1,4 +1,4 @@
-[![arckhe-curso-visual-dna — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/)
+[![arckhe-curso-visual-dna — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/guia/)
 
 # Visual DNA v6.2
 
@@ -10,7 +10,7 @@ Ilustrações geradas com Codex image_gen; o mecanismo não expõe seletor de ve
 
 ## English / Español
 
-[English](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/es/)
+[English](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/guia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/guia/es/)
 
 Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. Ilustrações originais compartilhadas; progresso e anotações separados por idioma.
 
@@ -29,7 +29,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-visual-dna/guia/)
 <!-- /arckhe-backlink:v1 -->
